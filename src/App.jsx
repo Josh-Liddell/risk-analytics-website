@@ -14,6 +14,7 @@ import { Example } from './components/websiteContent/Example';
 import { Healthcare } from './components/websiteContent/Healthcare';
 import { HomeLanding } from './components/websiteContent/HomeLanding';
 import { Transportation } from './components/websiteContent/Transportation';
+import { ScenarioLab } from './components/websiteContent/ScenarioLab';
 
 // assets
 import logoPng from './assets/Utah-Industry-Icon-Small@2x.png';
@@ -55,6 +56,7 @@ export function App() {
           buildMenuItem('Healthcare', '/healthcare'),
           buildMenuItem('Education', '/education'),
           buildMenuItem('Transportation', '/transportation'),
+          buildMenuItem('Scenario Lab', '/scenarios'),
           // buildMenuItem('Example', '/example'),
           buildMenuItem('Federal News', '/news'),
           buildMenuItem('Our Team', '/about'),
@@ -104,6 +106,7 @@ export function App() {
         <Route path="/healthcare" element={<Healthcare />} />
         <Route path="/education" element={<Education />} />
         <Route path="/transportation" element={<Transportation />} />
+        <Route path="/scenarios" element={<ScenarioLab />} />
         <Route path="/about" element={<About />} />
         <Route path="/news" element={<News />} />
         <Route path="/example" element={<Example />} />
