@@ -1,0 +1,205 @@
+// Scenario Lab page (/scenarios). Builds on the .dashboard block; only what it lacks is here.
+.utah-design-system .scenario-lab {
+  &__status {
+    margin-top: var(--spacing-s);
+    font-size: var(--font-size-s);
+  }
+
+  &__composer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--spacing-2xl);
+    align-items: start;
+
+    @media (min-width: 960px) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    }
+  }
+
+  &__presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+    margin-bottom: var(--spacing-l);
+  }
+
+  &__group {
+    border: 0;
+    margin: 0 0 var(--spacing-l);
+    padding: 0;
+
+    legend {
+      padding: 0;
+      font-size: var(--font-size-m);
+      font-weight: var(--font-weight-bold);
+      color: var(--primary-color-dark);
+    }
+  }
+
+  &__hint {
+    margin: var(--spacing-3xs) 0 var(--spacing-xs);
+    font-size: var(--font-size-s);
+    color: var(--gray-color);
+  }
+
+  &__options {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
+    gap: var(--spacing-xs);
+
+    &--steps {
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__option {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    min-height: 2.75rem;
+    margin: 0;
+    padding: var(--spacing-xs) var(--spacing-s);
+    text-align: left;
+    white-space: normal;
+  }
+
+  &__option-label {
+    font-weight: var(--font-weight-semi-bold);
+  }
+
+  &__option-detail {
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-normal);
+    opacity: 0.8;
+  }
+
+  &__result {
+    border-radius: var(--radius-large);
+    padding: var(--spacing-l);
+    background: var(--gray-light-color);
+    border-color: var(--gray-light-color);
+  }
+
+  &__result-label {
+    font-size: var(--font-size-s);
+    font-weight: var(--font-weight-semi-bold);
+    color: var(--gray-color);
+  }
+
+  &__result-value {
+    font-size: var(--font-size-7xl);
+    font-weight: var(--font-weight-black);
+    line-height: 1.1;
+    color: var(--primary-color);
+  }
+
+  &__result-note {
+    font-size: var(--font-size-m);
+    color: var(--primary-color-dark);
+  }
+
+  &__split {
+    display: flex;
+    gap: var(--spacing-3xs);
+    height: var(--spacing-s);
+    margin: var(--spacing) 0 var(--spacing-xs);
+    border-radius: var(--radius-small);
+    overflow: hidden;
+
+    span {
+      display: block;
+      height: 100%;
+    }
+  }
+
+  &__legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-3xs) var(--spacing-l);
+    font-size: var(--font-size-s);
+
+    i {
+      display: inline-block;
+      width: var(--spacing-s);
+      height: var(--spacing-s);
+      margin-right: var(--spacing-2xs);
+      border-radius: var(--radius-small);
+      vertical-align: middle;
+    }
+  }
+
+  &__fill--primary {
+    background: var(--primary-color);
+  }
+
+  &__fill--secondary {
+    background: var(--secondary-color);
+  }
+
+  &__fill--gray {
+    background: var(--gray-medium-color);
+  }
+
+  &__callout {
+    margin: var(--spacing) 0 0;
+    padding-left: var(--spacing-s);
+    border-left: 3px solid var(--primary-color-dark);
+    font-size: var(--font-size-s);
+
+    &--cash {
+      border-left-color: var(--secondary-color);
+    }
+  }
+
+  &__minor-head {
+    margin: var(--spacing-l) 0 var(--spacing-2xs);
+    font-size: var(--font-size-m);
+    color: var(--primary-color-dark);
+  }
+
+  &__table-compact {
+    background: transparent;
+  }
+
+  .dashboard__bar-pct {
+    width: auto;
+    min-width: var(--spacing-2xl);
+    white-space: nowrap;
+  }
+
+  &__ledger td {
+    vertical-align: top;
+  }
+
+  &__judgment {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--spacing-2xs);
+    margin-top: var(--spacing-2xs);
+    font-size: var(--font-size-s);
+
+    input {
+      width: 5rem;
+      padding: var(--spacing-3xs) var(--spacing-2xs);
+    }
+  }
+
+  &__combined {
+    margin-top: var(--spacing);
+  }
+
+  &__scale {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-2xs);
+    margin-top: var(--spacing-s);
+  }
+
+  &__chart {
+    height: 18rem;
+    margin-bottom: var(--spacing);
+  }
+}

@@ -1,0 +1,915 @@
+{
+ "meta": {
+  "asOf": "2026-12-15",
+  "baselineYear": "SFY2028",
+  "enrollment": 640471,
+  "baselineTotal": 673402675.0,
+  "programCount": 31,
+  "fy27Status": "On Dec 15, 2026, education funding continues at FY2026 levels under a stopgap through March 19, 2027. The House passed its FY27 bill out of committee in June; the Senate released its bill on Nov 16.",
+  "notice": "Prototype. USBE figures come from its SFY2028 federal funds report; economy and reserve figures from LFA's FY2026 Budget Stress Test. Not yet reviewed by USBE or LFA.",
+  "sources": [
+   {
+    "label": "USBE Federal Funds Request Summary (FFRS), State FY2028",
+    "provider": "USBE (Sara Harward, Grants Compliance Officer)"
+   },
+   {
+    "label": "GPP Analytics, Performance Audit of USBE Direct and Indirect Costs for Federal Compliance (Nov 26, 2025)",
+    "provider": "USBE (Sara Harward), forwarded 2026-10-09"
+   },
+   {
+    "label": "USBE 2026 Federal Funds Contingency Plan (25% reduction exercise)",
+    "provider": "USBE (Sara Harward), Federal Reduction Report folder"
+   },
+   {
+    "label": "USBE program-level Federal Funds Reduction Contingency Plan workbooks (13 files)",
+    "provider": "USBE grant managers via Sara Harward"
+   },
+   {
+    "label": "House Appropriations Committee FY2027 Labor-HHS-Education bill (approved June 9, 2026)",
+    "provider": "Public reporting (AASA, Education Week, SchoolHouse Connection, ESEA Network, June 2026); Nelson Mullins appropriations alert appendix (Nov 2026)"
+   },
+   {
+    "label": "President's FY2027 Budget Request (April 3, 2026)",
+    "provider": "OMB Budget Appendix; public reporting (K-12 Dive, AASA, CEC, NYSED)"
+   },
+   {
+    "label": "Committee for Education Funding FY2026 funding table (final, Jan 2026)",
+    "provider": "CEF"
+   },
+   {
+    "label": "FY2013 sequestration of Education programs",
+    "provider": "New America; Education Week (2013)"
+   },
+   {
+    "label": "July 1, 2025 withholding of FY2025 Title I-C, II-A, III-A, IV-A, IV-B and adult education funds",
+    "provider": "KUER, Salt Lake Tribune, Education Week (July 2025)"
+   },
+   {
+    "label": "U.S. Department of Education Congressional Action tables, FY2018-FY2024 (Excel)",
+    "provider": "ed.gov budget tables"
+   },
+   {
+    "label": "Education Department Budget History Table, FY1980-FY2021 (Excel)",
+    "provider": "ed.gov budget history"
+   },
+   {
+    "label": "Committee for Education Funding FY2026 funding table (final, updated Feb 23, 2026)",
+    "provider": "CEF"
+   },
+   {
+    "label": "Senate Appropriations Committee FY2027 Labor-HHS-Education bill (released Nov 16, 2026)",
+    "provider": "Nelson Mullins appropriations alert (Nov 2026)"
+   },
+   {
+    "label": "Continuing resolution extending FY2026 levels through March 19, 2027 (enacted Dec 2026)",
+    "provider": "Education Week, NPR, Steptoe (Dec 11, 2026)"
+   }
+  ]
+ },
+ "programs": [
+  {
+   "key": "nslp",
+   "name": "School Lunch",
+   "fullName": "National School Lunch Program",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 283634100,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "idea_b",
+   "name": "IDEA Part B (Special Ed)",
+   "fullName": "IDEA Part B - Special Education Grants to States",
+   "tier": "A",
+   "tierLabel": "Core formula",
+   "award": 143052803,
+   "passThrough": 0.89,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "title1a",
+   "name": "Title I-A",
+   "fullName": "Title I, Part A - Grants to LEAs",
+   "tier": "A",
+   "tierLabel": "Core formula",
+   "award": 92441550,
+   "passThrough": 0.99,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": 0.035,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -0.103,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "sbp",
+   "name": "School Breakfast",
+   "fullName": "School Breakfast Program",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 29323110,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "tefap_food",
+   "name": "TEFAP Food",
+   "fullName": "Emergency Food Assistance Program (Commodities)",
+   "tier": "C2",
+   "tierLabel": "USDA discretionary",
+   "award": 26215571,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "perkins",
+   "name": "Perkins CTE",
+   "fullName": "Perkins V - Career & Technical Education State Grant",
+   "tier": "D",
+   "tierLabel": "Other ED",
+   "award": 17394096,
+   "passThrough": 0.85,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "title2a",
+   "name": "Title II-A (Teachers)",
+   "fullName": "Title II, Part A - Supporting Effective Instruction",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 16501617,
+   "passThrough": 0.92,
+   "withheld2025": true,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": -0.69
+   }
+  },
+  {
+   "key": "title4a",
+   "name": "Title IV-A (Enrichment)",
+   "fullName": "Title IV, Part A - Student Support & Academic Enrichment",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 7363379,
+   "passThrough": 0.96,
+   "withheld2025": true,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": -0.69
+   }
+  },
+  {
+   "key": "cnp_sae",
+   "name": "Nutrition State Admin",
+   "fullName": "Child Nutrition State Administrative Expenses",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 7353381,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "cclc21",
+   "name": "21st Century After-School",
+   "fullName": "Title IV, Part B - 21st Century Community Learning Centers",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 7075113,
+   "passThrough": 0.95,
+   "withheld2025": true,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": -1.0
+   }
+  },
+  {
+   "key": "title3",
+   "name": "Title III (English Learners)",
+   "fullName": "Title III, Part A - English Language Acquisition",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 7053899,
+   "passThrough": 0.95,
+   "withheld2025": true,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": -1.0
+   }
+  },
+  {
+   "key": "assess",
+   "name": "State Assessments",
+   "fullName": "State Assessments Formula Grants",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 5693078,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": -0.69
+   }
+  },
+  {
+   "key": "tefap_admin",
+   "name": "TEFAP Admin",
+   "fullName": "Emergency Food Assistance Program (Administrative)",
+   "tier": "C2",
+   "tierLabel": "USDA discretionary",
+   "award": 5248126,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "adult_ed",
+   "name": "Adult Education",
+   "fullName": "Adult Education - State Grant Program (AEFLA)",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 4565291,
+   "passThrough": 0.85,
+   "withheld2025": true,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "idea_pre",
+   "name": "IDEA Preschool",
+   "fullName": "IDEA Part B Section 619 - Preschool Grants",
+   "tier": "A",
+   "tierLabel": "Core formula",
+   "award": 3974569,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "ffvp",
+   "name": "Fresh Fruit & Vegetables",
+   "fullName": "Fresh Fruit and Vegetable Program",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 3516927,
+   "passThrough": 0.95,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "cacfp",
+   "name": "Child & Adult Care Food",
+   "fullName": "Child and Adult Care Food Program",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 2944363,
+   "passThrough": 0.8215,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "slds",
+   "name": "Longitudinal Data (SLDS)",
+   "fullName": "Statewide Longitudinal Data Systems",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 2389204,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "idea_b_supp",
+   "name": "IDEA Part B Supplemental",
+   "fullName": "IDEA Part B - Supplemental",
+   "tier": "A",
+   "tierLabel": "Core formula",
+   "award": 1757430,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "indian_ed",
+   "name": "Indian Education",
+   "fullName": "Title VI Indian Education (grants direct to LEAs)",
+   "tier": "D",
+   "tierLabel": "Other ED",
+   "award": 1531164,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "sfsp",
+   "name": "Summer Food",
+   "fullName": "Summer Food Service Program",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 870268,
+   "passThrough": 0.9,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "title1d",
+   "name": "Neglected & Delinquent",
+   "fullName": "Title I, Part D - Neglected & Delinquent",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 759715,
+   "passThrough": 0.99,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": -0.69
+   }
+  },
+  {
+   "key": "ehcy",
+   "name": "Homeless Children & Youth",
+   "fullName": "Education for Homeless Children and Youth (McKinney-Vento)",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 635713,
+   "passThrough": 0.98,
+   "withheld2025": false,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": -0.69
+   }
+  },
+  {
+   "key": "migrant",
+   "name": "Migrant Education",
+   "fullName": "Title I, Part C - Migrant Education State Grant",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 622751,
+   "passThrough": 0.84,
+   "withheld2025": true,
+   "hasPlan": true,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": -1.0
+   }
+  },
+  {
+   "key": "cn_tech",
+   "name": "Nutrition Tech Grant",
+   "fullName": "Child Nutrition Technology Innovation Grant",
+   "tier": "C2",
+   "tierLabel": "USDA discretionary",
+   "award": 541924,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "farm2school",
+   "name": "Farm to School",
+   "fullName": "Farm to School Grant",
+   "tier": "C2",
+   "tierLabel": "USDA discretionary",
+   "award": 375000,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "idea_pre_supp",
+   "name": "IDEA Preschool Supplemental",
+   "fullName": "IDEA Preschool - Supplemental",
+   "tier": "A",
+   "tierLabel": "Core formula",
+   "award": 171086,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "cn_equipment",
+   "name": "Kitchen Equipment Grants",
+   "fullName": "Child Nutrition Equipment Grants",
+   "tier": "C2",
+   "tierLabel": "USDA discretionary",
+   "award": 150375,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "deafblind",
+   "name": "Deaf-Blind Project",
+   "fullName": "Utah Deaf-Blind Project",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 120736,
+   "passThrough": 0.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": 0.0,
+    "president": 0.0
+   }
+  },
+  {
+   "key": "migrant_coord",
+   "name": "Migrant Coordination",
+   "fullName": "Migrant Education - Coordination Program",
+   "tier": "B",
+   "tierLabel": "Often targeted",
+   "award": 115086,
+   "passThrough": 0.84,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": -0.05,
+    "house": -1.0,
+    "president": -1.0
+   }
+  },
+  {
+   "key": "milk",
+   "name": "Special Milk",
+   "fullName": "Special Milk Program",
+   "tier": "C",
+   "tierLabel": "School meals",
+   "award": 11250,
+   "passThrough": 1.0,
+   "withheld2025": false,
+   "hasPlan": false,
+   "sigma": null,
+   "shocks": {
+    "sequester": 0.0,
+    "house": 0.0,
+    "president": 0.0
+   }
+  }
+ ],
+ "tiers": {
+  "A": {
+   "label": "Core formula",
+   "sigma_idio": 0.015,
+   "cut_prob": 0.6,
+   "elim_share": 0.0,
+   "partial_mean": 0.08,
+   "partial_conc": 20.0
+  },
+  "B": {
+   "label": "Often targeted",
+   "sigma_idio": 0.05,
+   "cut_prob": 0.55,
+   "elim_share": 0.5,
+   "partial_mean": 0.3,
+   "partial_conc": 6.0
+  },
+  "C": {
+   "label": "School meals",
+   "sigma_idio": 0.01,
+   "cut_prob": 0.1,
+   "elim_share": 0.0,
+   "partial_mean": 0.05,
+   "partial_conc": 20.0
+  },
+  "C2": {
+   "label": "USDA discretionary",
+   "sigma_idio": 0.08,
+   "cut_prob": 0.35,
+   "elim_share": 0.1,
+   "partial_mean": 0.2,
+   "partial_conc": 6.0
+  },
+  "D": {
+   "label": "Other ED",
+   "sigma_idio": 0.04,
+   "cut_prob": 0.3,
+   "elim_share": 0.0,
+   "partial_mean": 0.1,
+   "partial_conc": 10.0
+  }
+ },
+ "monteCarlo": {
+  "pEvent": 0.15,
+  "sigmaCommon": 0.015,
+  "pIdioCut": 0.02,
+  "idioCutMean": 0.1,
+  "seed": 249,
+  "sims": 20000
+ },
+ "options": {
+  "federal": [
+   {
+    "id": "level",
+    "label": "Level funding",
+    "detail": "FY26 amounts continue",
+    "stress": false,
+    "basis": "When nobody proposes a cut, the final law cuts a line 5%+ only about 1.0% of the time (2 of 253 lines, FY2018–FY2026). The current stopgap keeps FY26 levels."
+   },
+   {
+    "id": "seq",
+    "label": "Sequester replay",
+    "detail": "5% cut, as in FY2013",
+    "stress": true,
+    "basis": "Needs a legal trigger. The last statutory caps with automatic cuts (Fiscal Responsibility Act) covered FY2024–FY2025; we found none for FY2027. Happened once, in FY2013."
+   },
+   {
+    "id": "house",
+    "label": "House FY27 bill",
+    "detail": "Title I −10%; six programs zeroed",
+    "stress": true,
+    "likelihood": {
+     "p": 2.3,
+     "lo": 0.0,
+     "hi": 8.6,
+     "confidence": 1
+    },
+    "basis": "Since FY2018, every K-12 line the House zeroed while the Senate funded it was funded in the final law: 0 of 21 lines eliminated (FY2018, FY2019, FY2026). House cuts of 5%+ the Senate didn't share were never enacted either (0 of 29). The FY27 Senate bill (Nov 16, 2026) holds these programs level, and new majorities take over both chambers in January. Only three budget years had this split, so confidence stays moderate."
+   },
+   {
+    "id": "pres",
+    "label": "President's FY27 request",
+    "detail": "Block grant at −69%; III, 21st CCLC cut",
+    "stress": true,
+    "likelihood": {
+     "p": 1.7,
+     "lo": 0.2,
+     "hi": 4.5,
+     "confidence": 1
+    },
+    "basis": "When the President zeroed a line and both chambers' bills kept it, the final law eliminated it 1 time in 85 (FY2018–FY2026). Over 1981–2026, 6 of 146 proposed eliminations became law. Both FY27 bills reject the K-12 block grant."
+   },
+   {
+    "id": "severe",
+    "label": "Worst documented case",
+    "detail": "Deeper of the two, plus a sequester",
+    "stress": true,
+    "likelihood": {
+     "p": 2.3,
+     "lo": 0,
+     "hi": 8.6,
+     "confidence": 0,
+     "bound": true
+    },
+    "basis": "We built this: the deeper House or President cut for each program, then a 5% sequester. It needs everything in the House bill plus a sequester with no legal trigger, so it cannot be likelier than the House bill alone."
+   },
+   {
+    "id": "usbe25",
+    "label": "USBE 25% planning case",
+    "detail": "USBE's contingency assumption",
+    "stress": true,
+    "basis": "USBE's own planning assumption, not a forecast."
+   },
+   {
+    "id": "custom",
+    "label": "Custom cut",
+    "detail": "Across appropriated programs",
+    "stress": true,
+    "basis": "Your own setting. No evidence attached."
+   }
+  ],
+  "timing": [
+   {
+    "id": "none",
+    "label": "On time",
+    "detail": "Funds arrive July 1",
+    "stress": false,
+    "weeks": 0,
+    "basis": "The default world."
+   },
+   {
+    "id": "w4",
+    "label": "Withheld 4 weeks",
+    "detail": "July 2025 replay",
+    "stress": true,
+    "weeks": 4,
+    "basis": "Happened once, July 2025, when $35.8M of Utah K-12 funds were held. ED told states the July 2026 payments would go out on time, and the FY2026 appropriations act addresses how ED releases these funds. One event is not a base rate."
+   },
+   {
+    "id": "w12",
+    "label": "Withheld 12 weeks",
+    "detail": "Stress case",
+    "stress": true,
+    "weeks": 12,
+    "basis": "We built this: three times the 2025 delay."
+   }
+  ],
+  "economy": [
+   {
+    "id": "base",
+    "label": "LFA baseline",
+    "detail": "As forecast",
+    "stress": false,
+    "stateVaR": 0,
+    "basis": "LFA and Moody's baseline: equally likely to come in better or worse."
+   },
+   {
+    "id": "mod",
+    "label": "Moderate recession",
+    "detail": "LFA scenario",
+    "stress": true,
+    "stateVaR": 4632000000,
+    "likelihood": {
+     "p": 10,
+     "lo": 10,
+     "hi": 10,
+     "confidence": 1
+    },
+    "basis": "Moody's calibration used in LFA's FY2026 stress test: a 10% chance the economy does worse than this."
+   },
+   {
+    "id": "sev",
+    "label": "Severe recession",
+    "detail": "LFA scenario",
+    "stress": true,
+    "stateVaR": 7532100000,
+    "likelihood": {
+     "p": 4,
+     "lo": 4,
+     "hi": 4,
+     "confidence": 1
+    },
+    "basis": "Same source: a 4% chance the economy does worse than this."
+   },
+   {
+    "id": "stag",
+    "label": "Stagflation",
+    "detail": "LFA scenario",
+    "stress": true,
+    "stateVaR": 4282500000,
+    "basis": "LFA and Moody's publish no probability for stagflation."
+   }
+  ]
+ },
+ "buffers": [
+  {
+   "label": "Easy",
+   "amount": 893600000
+  },
+  {
+   "label": "Moderately easy",
+   "amount": 3483500000
+  },
+  {
+   "label": "Somewhat difficult",
+   "amount": 5451200000
+  },
+  {
+   "label": "Difficult",
+   "amount": 1305900000
+  }
+ ],
+ "baseRecord": [
+  {
+   "when": "The House zeroed a line the Senate funded",
+   "outcome": "Line eliminated",
+   "n": 21,
+   "k": 0,
+   "p": 2.3,
+   "lo": 0.0,
+   "hi": 8.6,
+   "term": "Remote"
+  },
+  {
+   "when": "The House cut a line 5%+ that the Senate held",
+   "outcome": "Line cut 5%+",
+   "n": 29,
+   "k": 0,
+   "p": 1.7,
+   "lo": 0.0,
+   "hi": 6.4,
+   "term": "Remote"
+  },
+  {
+   "when": "The President zeroed a line both chambers funded",
+   "outcome": "Line eliminated",
+   "n": 85,
+   "k": 1,
+   "p": 1.7,
+   "lo": 0.2,
+   "hi": 4.5,
+   "term": "Remote"
+  },
+  {
+   "when": "Any presidential proposal to zero a line (1981–2026)",
+   "outcome": "Line eliminated",
+   "n": 146,
+   "k": 6,
+   "p": 4.4,
+   "lo": 2.0,
+   "hi": 7.5,
+   "term": "Remote"
+  },
+  {
+   "when": "The Senate proposed a partial cut",
+   "outcome": "Half or more of the cut enacted",
+   "n": 20,
+   "k": 9,
+   "p": 45.2,
+   "lo": 28.0,
+   "hi": 63.0,
+   "term": "Roughly even chance"
+  },
+  {
+   "when": "Nobody proposed a cut",
+   "outcome": "Line cut 5%+ anyway",
+   "n": 253,
+   "k": 2,
+   "p": 1.0,
+   "lo": 0.2,
+   "hi": 2.2,
+   "term": "Under 1%"
+  }
+ ],
+ "icd": [
+  [
+   0,
+   1,
+   "Under 1%"
+  ],
+  [
+   1,
+   5,
+   "Remote"
+  ],
+  [
+   5,
+   20,
+   "Very unlikely"
+  ],
+  [
+   20,
+   45,
+   "Unlikely"
+  ],
+  [
+   45,
+   55,
+   "Roughly even chance"
+  ],
+  [
+   55,
+   80,
+   "Likely"
+  ],
+  [
+   80,
+   95,
+   "Very likely"
+  ],
+  [
+   95,
+   101,
+   "Almost certain"
+  ]
+ ],
+ "withheldPrograms": "Title I-C, II-A, III-A, IV-A, IV-B and adult education"
+}
